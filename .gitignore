@@ -1,0 +1,20 @@
+# Environnements / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Données / sorties / modèles
+data/
+results/
+runs/
+checkpoints/
+*.onnx
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+ 
